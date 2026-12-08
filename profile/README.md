@@ -1,20 +1,20 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/ZenAppDev/.github/main/assets/logo.png" alt="ZenAppDev" width="160" />
-
-# ZenAppDev
-
-**Build less, build better.**
-
-一个属于 AI 时代、崇尚克制与优雅的开发者社区。
-
-A developer community for the AI era, crafting restrained and elegant software with intention.
-
-[Website](https://zenappdev.com) · [Discussions](https://github.com/orgs/ZenAppDev/discussions) · [Discord](#) · [Showcase](https://github.com/orgs/ZenAppDev/discussions/categories/showcase)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/profile-hero-dark.png" />
+    <img src="../assets/profile-hero-light.png" alt="Build less, build better." width="840" />
+  </picture>
+  <h1>ZenAppDev</h1>
+  <p>
+    一个属于 AI 时代、崇尚克制与优雅的开发者社区。<br />
+    A developer community for the AI era, crafting restrained and elegant software with intention.
+  </p>
+  <p>
+    <a href="https://zenappdev.com">Website</a> ·
+    <a href="https://github.com/orgs/ZenAppDev/discussions">Discussions</a> ·
+    <a href="#">Discord</a> ·
+    <a href="https://github.com/orgs/ZenAppDev/discussions/categories/showcase">Showcase</a>
+  </p>
 </div>
-
----
 
 ## Why ZenAppDev
 
@@ -22,24 +22,25 @@ AI has made building cheap. Anyone can now ship ten features in a weekend.
 
 That is exactly why restraint matters more than ever.
 
-When code is abundant, **judgment becomes the scarce resource**: knowing what to build, what to leave out, and when something is finished. ZenAppDev is a place for developers who believe that the best software is not the one with the most features, but the one where every detail has a reason to exist.
+> When code is abundant, **judgment becomes the scarce resource**: knowing what to build, what to leave out, and when something is finished.
+
+ZenAppDev is a place for developers who believe that the best software is not the one with the most features, but the one where every detail has a reason to exist.
 
 We use the most advanced tools available. We just use them with intention.
-
----
 
 ## Our Philosophy
 
 ### Build less
+
 Every feature has a cost: in complexity, in maintenance, in the user's attention. We say no by default, and yes on purpose. Removing is a design skill, not a compromise.
 
 ### Build better
+
 Fewer things, done with care. Thoughtful interactions, clear interfaces, honest performance, clean code. Polish is not decoration; it is respect for the people who use what we make.
 
 ### Build with AI, think as a human
-AI is our most powerful collaborator, not our replacement. We let it accelerate the work, while we stay responsible for taste, direction, and quality.
 
----
+AI is our most powerful collaborator, not our replacement. We let it accelerate the work, while we stay responsible for taste, direction, and quality.
 
 ## Principles
 
@@ -52,8 +53,6 @@ AI is our most powerful collaborator, not our replacement. We let it accelerate 
 | **Share the craft** | Explain the *why*, not just the *what*. |
 | **Finish things** | A small, complete app beats a large, abandoned one. |
 
----
-
 ## What We Do
 
 - **Showcase** — Share small, well-crafted apps and the decisions behind them.
@@ -61,8 +60,6 @@ AI is our most powerful collaborator, not our replacement. We let it accelerate 
 - **Design Critiques** — Give and receive thoughtful feedback on product, UI, and code.
 - **Deep Notes** — Long-form writing on product thinking, minimal design, and engineering craft.
 - **Build Sessions** — Periodic focused challenges: one idea, one weekend, one polished result.
-
----
 
 ## Who It's For
 
@@ -75,16 +72,12 @@ ZenAppDev welcomes you if you are:
 
 No matter your experience level, what matters is care for the craft.
 
----
-
 ## Getting Started
 
 1. **Introduce yourself** in [Discussions → Introductions](https://github.com/orgs/ZenAppDev/discussions/categories/introductions).
 2. **Share something you've built**, however small, in [Showcase](https://github.com/orgs/ZenAppDev/discussions/categories/showcase).
 3. **Read the [Contributing Guide](https://github.com/ZenAppDev/.github/blob/main/CONTRIBUTING.md)** before opening issues or pull requests.
 4. **Join the conversation** on [Discord](#).
-
----
 
 ## Contributing
 
@@ -96,16 +89,12 @@ Before contributing, please ask yourself one question:
 
 See [CONTRIBUTING.md](https://github.com/ZenAppDev/.github/blob/main/CONTRIBUTING.md) for details.
 
----
-
 ## Code of Conduct
 
 Be kind. Be honest. Critique the work, never the person.
 Assume good intent, and give feedback the way you would like to receive it.
 
 Please read our full [Code of Conduct](https://github.com/ZenAppDev/.github/blob/main/CODE_OF_CONDUCT.md).
-
----
 
 ## License
 
@@ -114,9 +103,7 @@ Code samples are licensed under the [MIT License](https://github.com/ZenAppDev/.
 
 ---
 
-<div align="center">
-
-**ZenAppDev**
-*Build less, build better.*
-
-</div>
+<p align="center">
+  <strong>ZenAppDev</strong><br />
+  <em>Build less, build better.</em>
+</p>
