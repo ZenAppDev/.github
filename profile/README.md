@@ -6,8 +6,9 @@
 
 **Build less, build better.**
 
-A developer community for the AI era —
-using advanced ways of creating to craft restrained, elegant apps.
+一个属于 AI 时代、崇尚克制与优雅的开发者社区。
+
+A developer community for the AI era, crafting restrained and elegant software with intention.
 
 [Website](https://zenappdev.com) · [Discussions](https://github.com/orgs/ZenAppDev/discussions) · [Discord](#) · [Showcase](https://github.com/orgs/ZenAppDev/discussions/categories/showcase)
 
@@ -73,21 +74,6 @@ ZenAppDev welcomes you if you are:
 - anyone who would rather build **one thing well** than ten things fast
 
 No matter your experience level, what matters is care for the craft.
-
----
-
-## About the Mark
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZenAppDev/.github/main/assets/logo-symbol-dark.png" />
-  <img src="https://raw.githubusercontent.com/ZenAppDev/.github/main/assets/logo-symbol.png" alt="ZenAppDev symbol" width="96" align="right" />
-</picture>
-
-Our logo is a solid circle, a zen stone, divided by a single Z-shaped cut.
-
-- **Made by subtraction.** The "Z" is not drawn; it is carved out. Nothing is added, only removed. *Build less.*
-- **Two identical halves.** The Z is rotationally symmetric, so the two pieces are exactly the same, interlocking to form a whole. Developer and AI. Individual and community.
-- **One point of light.** A single amber dot sits at the center of the cut: the spark that appears in the space between.
 
 ---
 
