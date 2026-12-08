@@ -48,7 +48,7 @@ AI is our most powerful collaborator, not our replacement. We let it accelerate 
 | **Intention over volume** | Start with the problem, not the feature list. |
 | **Subtraction is progress** | A pull request that deletes code can be the best one of the week. |
 | **Details are the product** | Spacing, wording, loading states, and edge cases matter. |
-| **Calm software** | Respect attention. No dark patterns, no needless noise. |
+| **Calm software** | Respect attention. No deceptive patterns, no needless noise. |
 | **Share the craft** | Explain the *why*, not just the *what*. |
 | **Finish things** | A small, complete app beats a large, abandoned one. |
 
